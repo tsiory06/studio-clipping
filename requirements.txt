@@ -1,0 +1,21 @@
+# Interface web locale
+streamlit>=1.36
+
+# Téléchargement YouTube
+yt-dlp>=2024.8.6
+
+# Transcription locale (GPU CUDA)
+faster-whisper>=1.0.3
+
+# Détection des meilleurs moments via LLM local
+ollama>=0.3.0
+
+# Wrapper FFmpeg (le binaire ffmpeg doit être installé séparément et dans le PATH)
+ffmpeg-python>=0.2.0
+
+# Auto-reframe / split-screen : détection de visage
+opencv-python>=4.9.0
+mediapipe>=0.10.9
+
+# B-roll auto (optionnel) : récupération de vidéos libres via Pexels
+requests>=2.31.0
